@@ -3,8 +3,8 @@ require "language/node"
 class Crackquiz < Formula
   desc "Cross-platform CLI tool for opening-quiz skill"
   homepage "https://github.com/anouar-bm/-CrackQuiz"
-  url "https://registry.npmjs.org/crackquiz/-/crackquiz-0.4.0.tgz"
-  sha256 "971b3ee2903a1d68867e6b34a88f966fb431afe1d3456734eadb6f7471478f98"
+  url "https://registry.npmjs.org/crackquiz/-/crackquiz-0.5.0.tgz"
+  sha256 "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f"
   license "ISC"
 
   depends_on "node"
